@@ -1,6 +1,7 @@
 id: ATLAS-CONF-2013-061
 sqrts: 8.0*TeV
 lumi: 20.1/fb
+prettyName: 0 or >=1 leptons + jets + >= 3 b-jets + Etmiss
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/
 publication: http://cds.cern.ch/record/1557778
 supersededBy: ATLAS-SUSY-2013-18

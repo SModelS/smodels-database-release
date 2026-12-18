@@ -1,6 +1,7 @@
 id: CMS-SUS-16-045
 sqrts: 13*TeV
 lumi: 35.9/fb
+prettyName: 2 b-jets + 2 h(gamma gamma)
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-16-045/index.html
 arxiv: https://arxiv.org/abs/1709.00384
 publication: Phys. Lett. B 779 (2018) 166

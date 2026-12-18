@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2019-08
 sqrts: 13*TeV
 lumi: 139.0/fb
+prettyName: 1 l + h(b b), EWK
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2019-08/
 arxiv: https://arxiv.org/abs/1909.09226
 publicationDOI: https://doi.org/10.1140/epjc/s10052-020-8050-3
@@ -35,6 +36,7 @@ regionSets: { 'bkgonly': ['STCREM_cuts', 'WREM_cuts', 'TRHMEM_cuts',
           'SR_LM_Med_MCT',
           'SR_LM_High_MCT',
           ]}
-statModels: { 'bkgonly': [ ( 'onnx', 'combined.onnx' ),
+statModels: { 'bkgonly': [ ( 'onnx', 'olll.onnx' ),
                            ( 'pyhf', 'simplified.json'),
                            ( 'full_pyhf', 'BkgOnly.json' ) ]}
+

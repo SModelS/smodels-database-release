@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2013-21
 sqrts: 8*TeV
 lumi: 20.3/fb
+prettyName: monojet or c-jet
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-21/
 arxiv: https://arxiv.org/abs/1407.0608v2
 publication: Phys. Rev. D. 90, 052008 (2014)

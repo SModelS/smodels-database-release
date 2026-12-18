@@ -1,6 +1,7 @@
 id: CMS-SUS-16-049
 sqrts: 13*TeV
 lumi: 35.9/fb
+prettyName: All hadronic stop
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-16-049/index.html
 arxiv: https://arxiv.org/abs/1707.03316
 publication: J. High Energy Phys. 10 (2017) 005

@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2013-23
 sqrts: 8*TeV
 lumi: 20.3/fb
+prettyName: 1 l + 2 b-jets (or 2 gamma)
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-23/
 arxiv: https://arxiv.org/abs/1501.07110
 publication: Eur. Phys. J. C (2015) 75:208

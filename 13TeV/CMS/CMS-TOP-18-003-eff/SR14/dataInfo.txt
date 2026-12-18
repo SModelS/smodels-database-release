@@ -1,0 +1,8 @@
+dataId: SR14
+dataType: efficiencyMap
+observedN: 1
+expectedBG: 1.9
+bgError: 0.5
+comment: signal region SR14 of the recast in arXiv:2609.00127
+upperLimit: 0.02364*fb
+expectedUpperLimit: 0.0292834*fb

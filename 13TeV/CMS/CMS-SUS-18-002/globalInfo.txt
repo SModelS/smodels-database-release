@@ -1,6 +1,7 @@
 id: CMS-SUS-18-002
 sqrts: 13*TeV
 lumi: 35.9/fb
+prettyName: gamma + (b-)jets, top tag
 url: https://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-18-002/
 arxiv: https://arxiv.org/abs/1901.06726
 publication: Eur. Phys. J. C 79 (2019) no.5, 444

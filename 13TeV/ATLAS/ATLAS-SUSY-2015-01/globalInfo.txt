@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2015-01
 sqrts: 13*TeV
 lumi: 3.2/fb
+prettyName: 2 b-jets
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-01/
 arxiv: https://arxiv.org/abs/1606.08772v2
 publication: Eur. Phys. J. C 76 (2016) 547

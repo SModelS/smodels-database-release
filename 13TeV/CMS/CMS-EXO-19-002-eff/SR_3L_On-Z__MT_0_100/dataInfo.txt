@@ -1,0 +1,8 @@
+dataId: SR_3L_On-Z__MT_0_100
+dataType: efficiencyMap
+observedN: 3639
+expectedBG: 3927.1
+bgError: 483.39
+comment: signal region 3L_On-Z__MT_0_100 of the recast in arXiv:2609.00127
+upperLimit: 5.18463*fb
+expectedUpperLimit: 5.19985*fb

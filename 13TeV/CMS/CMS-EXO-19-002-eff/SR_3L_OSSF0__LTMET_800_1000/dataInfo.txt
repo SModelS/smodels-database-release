@@ -1,0 +1,8 @@
+dataId: SR_3L_OSSF0__LTMET_800_1000
+dataType: efficiencyMap
+observedN: 2
+expectedBG: 2.1182
+bgError: 0.70162
+comment: signal region 3L_OSSF0__LTMET_800_1000 of the recast in arXiv:2609.00127
+upperLimit: 0.0312314*fb
+expectedUpperLimit: 0.0319728*fb

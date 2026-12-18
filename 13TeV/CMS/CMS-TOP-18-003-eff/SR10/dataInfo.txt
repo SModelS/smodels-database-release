@@ -1,0 +1,8 @@
+dataId: SR10
+dataType: efficiencyMap
+observedN: 3
+expectedBG: 2.55
+bgError: 0.38
+comment: signal region SR10 of the recast in arXiv:2609.00127
+upperLimit: 0.0369377*fb
+expectedUpperLimit: 0.0336212*fb

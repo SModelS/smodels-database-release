@@ -1,6 +1,7 @@
 id: CMS-SUS-16-048
 sqrts: 13*TeV
 lumi: 35.9/fb
+prettyName: soft OS l
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-16-048/index.html
 arxiv: https://arxiv.org/abs/1801.01846
 publication: Phys. Lett. B 782 (2018) 440

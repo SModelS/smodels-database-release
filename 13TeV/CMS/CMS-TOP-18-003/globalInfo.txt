@@ -1,0 +1,11 @@
+id: CMS-TOP-18-003
+sqrts: 13*TeV
+lumi: 137/fb
+prettyName: SS- or multi-lepton
+url: https://cms-results.web.cern.ch/cms-results/public-results/publications/TOP-18-003/
+arxiv: http://arxiv.org/abs/1908.06463
+publication: Eur. Phys. J. C 80 (2020) 75
+publicationDOI: http://dx.doi.org/10.1140/epjc/s10052-019-7593-7
+contact: cms-phys-conveners-exo@cern.ch
+implementedBy: AM
+lastUpdate: 2026/11/20

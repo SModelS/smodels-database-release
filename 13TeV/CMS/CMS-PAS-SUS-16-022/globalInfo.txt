@@ -1,6 +1,7 @@
 id: CMS-PAS-SUS-16-022
 sqrts: 13*TeV
 lumi: 12.9/fb
+prettyName: >= 3 leptons + Etmiss
 url: http://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/SUS-16-022/
 supersededBy: CMS-SUS-16-041
 implementedBy: Federico Ambrogi

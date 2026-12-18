@@ -1,6 +1,7 @@
 id: CMS-SUS-16-037
 sqrts: 13*TeV
 lumi: 35.9/fb
+prettyName: 1 l + jets with MJ
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-16-037/index.html
 arxiv: https://arxiv.org/abs/1705.04673
 publication: Phys. Rev. Lett. 119 (2017) 151802

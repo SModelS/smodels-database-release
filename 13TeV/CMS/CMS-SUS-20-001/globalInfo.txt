@@ -1,6 +1,7 @@
 id: CMS-SUS-20-001
 sqrts: 13*TeV
 lumi: 137/fb
+prettyName: SFOS l
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-20-001/index.html
 arxiv: https://arxiv.org/abs/2012.08600
 publication: JHEP 04 (2021) 123

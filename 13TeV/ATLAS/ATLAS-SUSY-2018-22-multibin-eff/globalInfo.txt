@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2018-22-multibin
 sqrts: 13*TeV
 lumi: 139.0/fb
+prettyName: multi-jets
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2018-22/
 arxiv: https://arxiv.org/abs/2010.14293
 publication: JHEP 02 (2021) 143

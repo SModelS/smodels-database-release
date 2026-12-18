@@ -1,6 +1,7 @@
 id: CMS-SUS-14-010
 sqrts: 8*TeV
 lumi: 19.5/fb
+prettyName: b-jets + 4 W
 url: https://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-14-010/index.html
 arxiv: https://arxiv.org/abs/1412.4109
 publication: Phys. Lett. B 745 (2015) 5

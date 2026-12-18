@@ -1,0 +1,8 @@
+dataId: SR_4L_mm__0B_OSFF20__ST_gg_400__M20OSSF_12_44
+dataType: efficiencyMap
+observedN: 3
+expectedBG: 5.3028
+bgError: 1.2905
+comment: signal region 4L(mm)_0B_OSFF20__ST_gg_400__M20OSSF_12_44 of the recast in arXiv:2609.00127
+upperLimit: 0.0310443*fb
+expectedUpperLimit: 0.0402187*fb

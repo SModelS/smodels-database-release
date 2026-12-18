@@ -1,0 +1,8 @@
+dataId: SR_3L_mm__0B_OSFF300_400_ll_ST_ll_800__M300OSSF_206_231
+dataType: efficiencyMap
+observedN: 26
+expectedBG: 22.281
+bgError: 3.4034
+comment: signal region 3L(mm)_0B_OSFF300_400_ll_ST_ll_800__M300OSSF_206_231 of the recast in arXiv:2609.00127
+upperLimit: 0.119747*fb
+expectedUpperLimit: 0.101152*fb

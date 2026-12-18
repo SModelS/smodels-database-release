@@ -1,6 +1,7 @@
 id: CMS-SUS-17-001
 sqrts: 13*TeV
 lumi: 35.9/fb
+prettyName: Stop search in dilepton + jets + Etmiss final state
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-17-001/index.html
 arxiv: https://arxiv.org/abs/1711.00752
 publication: Phys. Rev. D 97 (2018) 032009

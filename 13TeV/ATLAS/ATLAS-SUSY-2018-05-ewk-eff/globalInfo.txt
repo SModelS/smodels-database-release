@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2018-05-ewk
 sqrts: 13*TeV
 lumi: 139.0/fb
+prettyName: 2 l + jets, EWK
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2018-05/
 arxiv: https://arxiv.org/abs/2204.13072
 publicationDOI: https://doi.org/10.1140/epjc/s10052-023-11434-w

@@ -1,6 +1,7 @@
 id: CMS-SUS-21-007
 sqrts: 13*TeV
 lumi: 138/fb
+prettyName: 1 l + top- or W-tag
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-21-007/index.html
 arxiv: https://arxiv.org/abs/2211.08476
 publication: JHEP 09 (2023) 149

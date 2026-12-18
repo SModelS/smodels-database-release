@@ -1,6 +1,7 @@
 id: CMS-SUS-19-011
 sqrts: 13*TeV
 lumi: 137/fb
+prettyName: 2 l stop
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-19-011/index.html
 arxiv: https://arxiv.org/abs/2008.05936
 publication: Eur.Phys.J.C 81 (2021) 1, 3

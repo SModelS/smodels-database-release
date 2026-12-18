@@ -1,6 +1,7 @@
 id: CMS-EXO-20-004
 sqrts: 13*TeV
 lumi: 137.0/fb
+prettyName: monojet
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-20-004/
 arxiv: https://arxiv.org/abs/2107.13021
 publication: JHEP 11(2021) 153

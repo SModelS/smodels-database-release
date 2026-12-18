@@ -1,6 +1,7 @@
 id: CMS-SUS-16-046
 sqrts: 13*TeV
 lumi: 35.9/fb
+prettyName: high-pT gamma
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-16-046/index.html
 arxiv: https://arxiv.org/abs/1711.08008
 publication: Phys. Lett. B 780 (2018) 118

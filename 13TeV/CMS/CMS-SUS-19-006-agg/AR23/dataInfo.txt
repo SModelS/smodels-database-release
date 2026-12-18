@@ -1,9 +1,8 @@
 dataId: AR23
 dataType: efficiencyMap
 observedN: 762
-expectedBG: 809.0
-bgError: 37.97368
-comment: SR95_Njet67_Nb2_HT6001200_MHT350600
-upperLimit: 0.438150*fb
-expectedUpperLimit: 0.682313*fb
-aggregated: SR95
+expectedBG: 782.0
+bgError: 26.0
+upperLimit: 0.442027*fb
+expectedUpperLimit: 0.551383*fb
+aggregated: SR95_Njet67_Nb2_HT6001200_MHT350600

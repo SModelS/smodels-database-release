@@ -1,6 +1,7 @@
 id: CMS-SUS-18-007
 sqrts: 13.0*TeV
 lumi: 77.5/fb
+prettyName: 2 h(gamma gamma), EWK
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-18-007/index.html
 arxiv: https://arxiv.org/abs/1908.08500
 publication: JHEP 11 (2019) 109

@@ -1,6 +1,7 @@
 id: CMS-SUS-17-010
 sqrts: 13*TeV
 lumi: 35.9/fb
+prettyName: 2 l stop
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-17-010
 arxiv: https://arxiv.org/abs/1807.07799
 publication: JHEP 1811 (2018) 079

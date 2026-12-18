@@ -1,6 +1,7 @@
 id: CMS-EXO-16-057
 sqrts: 8*TeV
 lumi: 19.7/fb
+prettyName: di b-jet resonance
 url: https://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-16-057/index.html
 arxiv: https://arxiv.org/abs/1802.06149
 publication: Phys. Rev. Lett. 120 (2018) 201801

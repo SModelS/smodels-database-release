@@ -1,0 +1,10 @@
+dataId: Rpc2L0bS
+dataType: efficiencyMap
+observedN: 7
+expectedBG: 6.0
+bgError: 1.8
+comment: column 5
+upperLimit: 0.2220*fb
+expectedUpperLimit: 0.2025*fb
+dataUrl: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2016-14/tab_05.png
+checked: True

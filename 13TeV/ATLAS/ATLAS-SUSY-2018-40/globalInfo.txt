@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2018-40
 sqrts: 13.0*TeV
 lumi: 139/fb
+prettyName: 2 b-jets + 2 h(tau tau)
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2018-40/
 arxiv: https://arxiv.org/abs/2103.08189
 publication: Phys. Rev. D 104 (2021) 032014

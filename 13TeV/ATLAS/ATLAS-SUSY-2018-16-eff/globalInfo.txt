@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2018-16
 sqrts: 13*TeV
 lumi: 139/fb
+prettyName: 2 soft l + jets, EWK
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2018-16/
 arxiv: https://arxiv.org/abs/1911.12606
 publication: Phys. Rev. D 101 (2020) 052005
@@ -177,9 +178,10 @@ regionSets: { 'ewkinos_sr2lonly': ['CR_ewk_VV_high',
           'SR_slep_2l_mm_high_h',
           'SR_slep_2l_mm_low_h',
           ]}
-statModels: { 'ewkinos_sr2lonly': [ ('onnx','ewkinos_nosiguncert.onnx'),
+statModels: { 'ewkinos_sr2lonly': [ ('onnx','ATLAS-SUSY-2018-16_EWKinos_V2_20261015.onnx'),
                                     ('pyhf','ewkinos_simple.json'),
                                     ('full_pyhf','EWKinos_bkgonly_SR2lOnly.json')],
-              'sleptons': [ ('onnx','sleptons_nosiguncert.onnx'),
+              'sleptons': [ ('onnx','ATLAS-SUSY-2018-16_Sleptons_V2_20261015.onnx'),
                             ('pyhf','sleptons_simple.json'),
                             ('full_pyhf','Sleptons_bkgonly.json')]}
+

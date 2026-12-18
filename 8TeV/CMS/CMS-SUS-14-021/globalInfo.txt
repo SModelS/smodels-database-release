@@ -1,6 +1,7 @@
 id: CMS-SUS-14-021
 sqrts: 8*TeV
 lumi: 19.7/fb
+prettyName: soft l, low jet mult.
 url: https://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-14-021/index.html
 arxiv: https://arxiv.org/abs/1512.08002
 publication: Phys. Lett. B 759 (2016) 9

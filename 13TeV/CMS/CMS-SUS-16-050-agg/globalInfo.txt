@@ -1,6 +1,7 @@
 id: CMS-SUS-16-050-agg
 sqrts: 13.0*TeV
 lumi: 35.9/fb
+prettyName: 0 l + top tag
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-16-050/index.html
 arxiv: https://arxiv.org/abs/1710.11188
 publication: Phys. Rev. D 97 (2018) 012007

@@ -1,9 +1,8 @@
 dataId: AR28
 dataType: efficiencyMap
 observedN: 2
-expectedBG: 3.0
-bgError: 2.03961
-comment: SR108_Njet67_Nb3_HT1200_MHT600850
-upperLimit: 0.032363*fb
-expectedUpperLimit: 0.039286*fb
-aggregated: SR108
+expectedBG: 2.68
+bgError: 0.99
+upperLimit: 0.030288*fb
+expectedUpperLimit: 0.035796*fb
+aggregated: SR108_Njet67_Nb3_HT1200_MHT600850

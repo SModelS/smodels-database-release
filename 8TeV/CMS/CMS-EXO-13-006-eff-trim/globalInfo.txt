@@ -1,6 +1,7 @@
 id: CMS-EXO-13-006
 sqrts: 8*TeV
 lumi: 18.8/fb
+prettyName: HSCP
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-13-006/index.html
 arxiv: https://arxiv.org/abs/1502.02522
 publication: Eur. Phys. J. C 75 (2015) 325

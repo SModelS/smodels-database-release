@@ -1,6 +1,7 @@
 id: CMS-SUS-19-010
 sqrts: 13*TeV
 lumi: 137/fb
+prettyName: jets + top- and W-tag
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-19-010/index.html
 arxiv: https://arxiv.org/abs/2103.01290
 publication: Phys. Rev. D 104 (2021) 052001

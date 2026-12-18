@@ -1,6 +1,7 @@
 id: CMS-SUS-13-004
 sqrts: 8*TeV
 lumi: 19.3/fb
+prettyName: >= 1 b-jet, Razor
 url: https://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-13-004/index.html
 arxiv: https://arxiv.org/abs/1502.00300v2
 publication: Phys. Rev. D 91, 052018

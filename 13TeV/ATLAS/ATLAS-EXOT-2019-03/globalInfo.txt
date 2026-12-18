@@ -1,6 +1,7 @@
 id: ATLAS-EXOT-2019-03
 sqrts: 13*TeV
 lumi: 139.0/fb
+prettyName: dijet resonance
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/EXOT-2019-03/
 arxiv: https://arxiv.org/abs/1910.08447
 publication: JHEP 03 (2020) 145

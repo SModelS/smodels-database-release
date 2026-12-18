@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2020-27
 sqrts: 13*TeV
 lumi: 139.0/fb
+prettyName: jets + >= 1 l, RPV
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2020-27/
 arxiv: https://arxiv.org/abs/2307.01094
 publication: JHEP 02 (2024) 107

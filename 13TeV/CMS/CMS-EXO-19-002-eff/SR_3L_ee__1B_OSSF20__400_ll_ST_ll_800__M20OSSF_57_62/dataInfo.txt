@@ -1,0 +1,8 @@
+dataId: SR_3L_ee__1B_OSSF20__400_ll_ST_ll_800__M20OSSF_57_62
+dataType: efficiencyMap
+observedN: 15
+expectedBG: 14.723
+bgError: 4.0863
+comment: signal region 3L(ee)_1B_OSSF20__400_ll_ST_ll_800__M20OSSF_57_62 of the recast in arXiv:2609.00127
+upperLimit: 0.0873344*fb
+expectedUpperLimit: 0.0865697*fb

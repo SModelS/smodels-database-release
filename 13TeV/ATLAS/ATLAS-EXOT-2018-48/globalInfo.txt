@@ -1,6 +1,7 @@
 id: ATLAS-EXOT-2018-48
 sqrts: 13*TeV
 lumi: 139.0/fb
+prettyName: di-top resonance
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/EXOT-2018-48/
 arxiv: https://arxiv.org/abs/2005.05138
 publication: JHEP 10 (2020) 61

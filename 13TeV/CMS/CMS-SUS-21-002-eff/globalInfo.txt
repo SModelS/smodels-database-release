@@ -1,6 +1,7 @@
 id: CMS-SUS-21-002
 sqrts: 13.0*TeV
 lumi: 137/fb
+prettyName: hadr. EWK
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-21-002/
 arxiv: https://arxiv.org/abs/2205.09597
 publication: Phys. Lett. B 842 (2023) 137460

@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2013-19
 sqrts: 8.0*TeV
 lumi: 20.3/fb
+prettyName: 2 OS l + (b-)jets
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/
 arxiv: https://arxiv.org/abs/1403.4853
 publication: JHEP 06 (2014) 124

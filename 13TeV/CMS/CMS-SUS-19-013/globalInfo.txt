@@ -1,6 +1,7 @@
 id: CMS-SUS-19-013
 sqrts: 13*TeV
 lumi: 137/fb
+prettyName: jets + boosted Z
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-19-013/index.html
 arxiv: https://arxiv.org/abs/2008.04422
 publication: JHEP 09 (2020), 149

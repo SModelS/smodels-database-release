@@ -1,6 +1,7 @@
 id: CMS-SUS-13-011
 sqrts: 8*TeV
 lumi: 19.5/fb
+prettyName: 1 l + >= 4 (1 b-)jets
 url: https://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-13-011/index.html
 arxiv: https://arxiv.org/abs/1308.1586v2
 publication: Eur. Phys. J. C 73 (2013) 2677

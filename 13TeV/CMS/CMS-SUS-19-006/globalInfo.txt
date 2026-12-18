@@ -1,6 +1,7 @@
 id: CMS-SUS-19-006
 sqrts: 13*TeV
 lumi: 137/fb
+prettyName: 0 l + jets, MHT
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-19-006/index.html
 arxiv: https://arxiv.org/abs/1908.04722
 publication: JHEP 10 (2019) 244

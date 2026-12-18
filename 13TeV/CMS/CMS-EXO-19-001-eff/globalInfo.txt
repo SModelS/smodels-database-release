@@ -1,6 +1,7 @@
 id: CMS-EXO-19-001
 sqrts: 13*TeV
 lumi: 137.0/fb
+prettyName: non-prompt jets
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-19-001/index.html
 arxiv: https://arxiv.org/abs/1906.06441
 publication: Phys. Lett. B 797 (2019) 134876

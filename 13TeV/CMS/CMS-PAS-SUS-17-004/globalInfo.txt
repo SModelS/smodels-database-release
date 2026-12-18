@@ -1,6 +1,7 @@
 id: CMS-PAS-SUS-17-004
 sqrts: 13*TeV
 lumi: 35.9/fb
+prettyName: Multilepton EWK searches
 url: http://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/SUS-17-004/index.html
 supersededBy: CMS-SUS-17-004
 implementedBy: Juhi Dutta

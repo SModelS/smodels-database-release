@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2016-32
 sqrts: 13*TeV
 lumi: 31.6/fb
+prettyName: HSCP
 url: http://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2016-32/
 arxiv: https://arxiv.org/abs/1902.01636
 publication: Phys. Rev. D 99 (2019) 092007

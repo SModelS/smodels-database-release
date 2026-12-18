@@ -1,0 +1,11 @@
+id: CMS-EXO-19-002
+sqrts: 13*TeV
+lumi: 137/fb
+prettyName: multi-lepton
+url: https://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-19-002/
+arxiv: http://arxiv.org/abs/1911.04968
+publication: JHEP 03 (2020) 051
+publicationDOI: http://dx.doi.org/10.1007/JHEP03(2020)051
+contact: cms-phys-conveners-exo@cern.ch
+implementedBy: AM
+lastUpdate: 2026/11/20

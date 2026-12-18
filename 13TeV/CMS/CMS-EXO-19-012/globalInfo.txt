@@ -1,6 +1,7 @@
 id: CMS-EXO-19-012
 sqrts: 13*TeV
 lumi: 137/fb
+prettyName: dijet resonance
 url: https://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-19-012/index.html
 arxiv: https://arxiv.org/abs/1911.03947
 publication: JHEP 05 (2020) 033

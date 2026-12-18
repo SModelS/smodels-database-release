@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2018-14
 sqrts: 13*TeV
 lumi: 139.0/fb
+prettyName: displaced vertices
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2018-14/
 arxiv: https://arxiv.org/abs/2011.07812
 publication: Phys. Rev. Lett. 127 (2021) 051802

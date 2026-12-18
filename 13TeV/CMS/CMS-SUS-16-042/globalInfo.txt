@@ -1,6 +1,7 @@
 id: CMS-SUS-16-042
 sqrts: 13*TeV
 lumi: 35.9/fb
+prettyName: 1 l + jets
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-16-042/index.html
 arxiv: https://arxiv.org/abs/1709.09814
 publication: Phys. Lett. B 780 (2018) 384

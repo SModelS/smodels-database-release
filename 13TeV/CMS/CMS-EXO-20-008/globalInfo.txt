@@ -1,6 +1,7 @@
 id: CMS-EXO-20-008
 sqrts: 13*TeV
 lumi: 138/fb
+prettyName: di-b resonance
 url: https://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-20-008/index.html
 arxiv: https://arxiv.org/abs/2205.01835
 publication: Phys. Rev. D 108 (2023) 012009

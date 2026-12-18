@@ -1,0 +1,23 @@
+txName: TTTtHtH
+constraint: {(PV > Tp(1),Tm(2)), (Tp(1) > t+,higgs), (Tm(2) > t-,higgs)}
+condition: None
+conditionDescription: None
+figureUrl: None
+source: Recast by T. Flacke and M. Kunkel
+validated: N/A
+axesMap: [{0: 'x', 1: 'x'}]
+dataMap: {0: (1, 'mass', GeV), 1: (2, 'mass', GeV)}
+finalState: ['MET', 'MET']
+efficiencyMap: [[[800.0,800.0],0.00799],
+[[900.0,900.0],0.01129],
+[[1000.0,1000.0],0.01452],
+[[1100.0,1100.0],0.01706],
+[[1200.0,1200.0],0.01886],
+[[1300.0,1300.0],0.02109],
+[[1400.0,1400.0],0.02157],
+[[1500.0,1500.0],0.02179],
+[[1600.0,1600.0],0.02165],
+[[1700.0,1700.0],0.02147],
+[[1800.0,1800.0],0.02009],
+[[1900.0,1900.0],0.01957],
+[[2000.0,2000.0],0.01835]]

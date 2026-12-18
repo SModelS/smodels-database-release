@@ -1,6 +1,7 @@
 id: CMS-EXO-12-026
 sqrts: 8*TeV
 lumi: 18.8/fb
+prettyName: HSCP
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-12-026/index.html
 arxiv: https://arxiv.org/abs/1305.0491
 publication: J. High Energy Phys. 07 (2013) 122

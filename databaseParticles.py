@@ -139,17 +139,23 @@ H0 = Particle(label='H0', isSM=False, eCharge = 0, colordim = 1, spin = 0)
 
 
 N = Particle(label='N', isSM=False, eCharge=0, colordim=1, spin=1./2.)
-Nb = Particle(label='Nb', isSM=False, eCharge=0, colordim=1, spin=1./2.)
-Lp = Particle(label='Lp', isSM=False, eCharge=+1, colordim=1, spin=1./2.)
-Lm = Particle(label='Lm', isSM=False, eCharge=-1, colordim=1, spin=1./2.)
+# Nb = Particle(label='Nb', isSM=False, eCharge=0, colordim=1, spin=1./2.)
+# VLneutral = MultiParticle('VLN', [N, Nb])
 
-VLneutral = MultiParticle('VLN', [N, Nb])
-VLcharged = MultiParticle('VLC', [Lp, Lm])
+Xp = Particle(label='Xp', isSM=False, eCharge=5./3., colordim=3, spin=1./2.)
+Xm = Particle(label='Xm', isSM=False, eCharge=-5./3., colordim=3, spin=1./2.)
+Tp = Particle(label='Tp', isSM=False, eCharge=2./3., colordim=3, spin=1./2.)
+Tm = Particle(label='Tm', isSM=False, eCharge=-2./3., colordim=3, spin=1./2.)
+Bp = Particle(label='Bp', isSM=False, eCharge=1./3., colordim=3, spin=1./2.)
+Bm = Particle(label='Bm', isSM=False, eCharge=-1./3., colordim=3, spin=1./2.)
+Yp = Particle(label='Yp', isSM=False, eCharge=4./3., colordim=3, spin=1./2.)
+Ym = Particle(label='Ym', isSM=False, eCharge=-4./3., colordim=3, spin=1./2.)
+X83p = Particle(label='X83p', isSM=False, eCharge=8./3., colordim=3, spin=1./2.)
+X83m = Particle(label='X83m', isSM=False, eCharge=-8./3., colordim=3, spin=1./2.)
 
-VLdoublet = MultiParticle('VL', [N, Nb, Lp, Lm])
-
-
-
+# BSM scalars: S+, S-, S0 are the same as Hp, Hm, H0 above (same quantum numbers), S++ = Spp, S-- = Smm
+Spp = Particle(label='Spp', isSM=False, eCharge=2., colordim=1, spin=0.)
+Smm = Particle(label='Smm', isSM=False, eCharge=-2., colordim=1, spin=0.)
 
 #Define list of inclusive final states:
 SMfinalStates = [eList,muList,taList,lpList,lmList,lList,WList,
@@ -158,8 +164,8 @@ SMfinalStates = [eList,muList,taList,lpList,lmList,lList,WList,
 SMfinalStates +=  SMList
 #Define list of BSM final states:
 BSMfinalStates = [MET,HSCP,RHadronU,RHadronD,RHadronG,RHadronQ,anyBSM,
-                  gluino,chargino,charginoBar,C1,Hp,Hm,Hpm,Zprime,H0,N,Nb,Lp,Lm]
-
+                  gluino,chargino,charginoBar,C1,Hp,Hm,Hpm,Zprime,H0,N,
+                  Xp,Xm,Tp,Tm,Bp,Bm,Yp,Ym,X83p,X83m,Spp,Smm]
 
 # Avoid double counting:
 for i, ptc in enumerate(SMfinalStates):

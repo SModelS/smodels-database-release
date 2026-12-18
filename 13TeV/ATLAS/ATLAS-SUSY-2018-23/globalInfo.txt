@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2018-23
 sqrts: 13.0*TeV
 lumi: 139./fb
+prettyName: W h(gamma gamma), EWK
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2018-23/
 publication: JHEP 10 (2020) 005
 publicationDOI: https://doi.org/10.1007/JHEP10(2020)005

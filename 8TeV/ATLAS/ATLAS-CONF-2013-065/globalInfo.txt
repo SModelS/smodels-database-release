@@ -1,6 +1,7 @@
 id: ATLAS-CONF-2013-065
 sqrts: 8.0*TeV
 lumi: 20.3/fb
+prettyName: 2 leptons + (b-)jets + Etmiss
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-065/
 supersededBy: ATLAS-SUSY-2013-19
 implementedBy: Andre Lessa

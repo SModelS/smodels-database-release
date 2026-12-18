@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2016-17
 sqrts: 13*TeV
 lumi: 36.1/fb
+prettyName: 2 OS l
 url: http://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2016-17/
 arxiv: https://arxiv.org/abs/1708.03247
 publication: Eur. Phys. J. C 77 (2017) 898

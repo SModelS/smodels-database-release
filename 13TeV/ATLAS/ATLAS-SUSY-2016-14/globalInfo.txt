@@ -1,10 +1,11 @@
 id: ATLAS-SUSY-2016-14
 sqrts: 13*TeV
 lumi: 36.1/fb
+prettyName: 2 SS or 3 l + jets
 url: http://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2016-14/
 arxiv: https://arxiv.org/abs/1706.03731
 publication: JHEP 09 (2017) 084
 publicationDOI: https://doi.org/10.1007/JHEP09(2017)084
 contact: atlas-phys-susy-conveners@cern.ch
-implementedBy: Juhi Dutta
-lastUpdate: 2018/10/1
+implementedBy: AM
+lastUpdate: 2026/11/19

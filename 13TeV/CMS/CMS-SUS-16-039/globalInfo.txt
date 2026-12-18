@@ -1,6 +1,7 @@
 id: CMS-SUS-16-039
 sqrts: 13*TeV
 lumi: 35.9/fb
+prettyName: multi-l, EWK
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-16-039/index.html
 arxiv: https://arxiv.org/abs/1709.05406
 publication: JHEP 03 (2018) 166

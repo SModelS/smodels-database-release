@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2018-08
 sqrts: 13.0*TeV
 lumi: 139/fb
+prettyName: 2 OS l
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2018-08/
 arxiv: https://arxiv.org/abs/2102.01444
 publication: JHEP 04 (2021) 165

@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2018-16
 sqrts: 13*TeV
 lumi: 139/fb
+prettyName: 2 soft l + jets, EWK
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2018-16/
 arxiv: https://arxiv.org/abs/1911.12606
 publication: Phys. Rev. D 101 (2020) 052005

@@ -1,9 +1,8 @@
 dataId: AR13
 dataType: efficiencyMap
 observedN: 138
-expectedBG: 125.0
-bgError: 16.13382
-comment: SR65_Njet45_Nb3_HT6001200_MHT350600
-upperLimit: 0.374053*fb
-expectedUpperLimit: 0.283989*fb
-aggregated: SR65
+expectedBG: 132.0
+bgError: 13.0
+upperLimit: 0.292199*fb
+expectedUpperLimit: 0.252528*fb
+aggregated: SR65_Njet45_Nb3_HT6001200_MHT350600

@@ -1,6 +1,7 @@
 id: CMS-EXO-19-019
 sqrts: 13*TeV
 lumi: 137/fb
+prettyName: di-lepton resonance
 url: https://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-19-019/
 arxiv: https://arxiv.org/abs/2103.02708
 publication: JHEP 07 (2021) 208

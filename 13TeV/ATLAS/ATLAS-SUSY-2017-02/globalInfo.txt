@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2017-02
 sqrts: 13*TeV
 lumi: 36.1/fb
+prettyName: 0 l + jets
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2017-02/
 arxiv: https://arxiv.org/abs/1806.04030
 publication: Phys. Rev. D 98 (2018) 092002

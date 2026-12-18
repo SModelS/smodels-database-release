@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "tool": "SModelS",
-  "version": "3.2.0",
-  "date_created": "2026-09-02T11:57:02.304411+02:00",
+  "version": "3.3.0",
+  "date_created": "2026-12-14T15:20:53.421181+01:00",
   "implementations_description": "SModelS analysis",
   "link_types": [ "main_url", "val_url", "publication", "arXiv" ],
   "url_templates": {
@@ -452,6 +452,10 @@
       "ana_id": "ATLAS-SUSY-2016-14",
       "implementations": [
         {
+          "name": "ATLAS-SUSY-2016-14_em",
+          "path": "13TeV/ATLAS/ATLAS-SUSY-2016-14-eff/"
+        },
+        {
           "name": "ATLAS-SUSY-2016-14_ul",
           "path": "13TeV/ATLAS/ATLAS-SUSY-2016-14/"
         }
@@ -772,8 +776,8 @@
           "path": "13TeV/ATLAS/ATLAS-SUSY-2018-09/"
         }
       ],
-      "pretty_name": "SS leptons + jets",
-      "publication_doi": "10.48550/arXiv.1909.08457",
+      "pretty_name": "2 SS l + jets",
+      "publication_doi": "10.1007/JHEP06(2020)046",
       "arXiv_id": "1909.08457",
       "signature_type": "prompt",
       "wiki": "https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2018-09/"
@@ -1071,7 +1075,7 @@
           "path": "13TeV/ATLAS/ATLAS-SUSY-2019-04/"
         }
       ],
-      "pretty_name": "jets + >= 1 l, RPV",
+      "pretty_name": "jets + 1 l or 2 SS l, RPV",
       "publication_doi": "http://dx.doi.org/10.1140/epjc/s10052-021-09761-x",
       "arXiv_id": "2106.09609",
       "signature_type": "prompt",
@@ -1210,6 +1214,25 @@
       "arXiv_id": "1906.06441",
       "signature_type": "displaced",
       "wiki": "http://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-19-001/index.html"
+    },
+    {
+      "inspire_id": 1764474,
+      "ana_id": "CMS-EXO-19-002",
+      "implementations": [
+        {
+          "name": "CMS-EXO-19-002_em",
+          "path": "13TeV/CMS/CMS-EXO-19-002-eff/"
+        },
+        {
+          "name": "CMS-EXO-19-002_ul",
+          "path": "13TeV/CMS/CMS-EXO-19-002/"
+        }
+      ],
+      "pretty_name": "multi-lepton",
+      "publication_doi": "http://dx.doi.org/10.1007/JHEP03(2020)051",
+      "arXiv_id": "1911.04968",
+      "signature_type": "prompt",
+      "wiki": "https://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-19-002/"
     },
     {
       "inspire_id": 1790827,
@@ -2292,6 +2315,25 @@
       "arXiv_id": "2508.13900",
       "signature_type": "prompt",
       "wiki": "https://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-23-003/index.html"
+    },
+    {
+      "inspire_id": 1750186,
+      "ana_id": "CMS-TOP-18-003",
+      "implementations": [
+        {
+          "name": "CMS-TOP-18-003_em",
+          "path": "13TeV/CMS/CMS-TOP-18-003-eff/"
+        },
+        {
+          "name": "CMS-TOP-18-003_ul",
+          "path": "13TeV/CMS/CMS-TOP-18-003/"
+        }
+      ],
+      "pretty_name": "SS- or multi-lepton",
+      "publication_doi": "http://dx.doi.org/10.1140/epjc/s10052-019-7593-7",
+      "arXiv_id": "1908.06463",
+      "signature_type": "prompt",
+      "wiki": "https://cms-results.web.cern.ch/cms-results/public-results/publications/TOP-18-003/"
     }
   ],
   "implementations_license": {

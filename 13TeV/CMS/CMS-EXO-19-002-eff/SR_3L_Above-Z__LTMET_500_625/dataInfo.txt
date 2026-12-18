@@ -1,0 +1,8 @@
+dataId: SR_3L_Above-Z__LTMET_500_625
+dataType: efficiencyMap
+observedN: 33
+expectedBG: 21.009
+bgError: 3.1397
+comment: signal region 3L_Above-Z__LTMET_500_625 of the recast in arXiv:2609.00127
+upperLimit: 0.178934*fb
+expectedUpperLimit: 0.116208*fb

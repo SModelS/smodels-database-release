@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2019-02
 sqrts: 13*TeV
 lumi: 139.0/fb
+prettyName: 2 soft l, EWK
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2019-02/
 arxiv: https://arxiv.org/abs/2209.13935
 publication: JHEP 06 (2023) 031

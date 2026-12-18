@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2018-06
 sqrts: 13*TeV
 lumi: 139/fb
+prettyName: 3 l, EWK
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2018-06/
 arxiv: https://arxiv.org/abs/1912.08479
 publication: Phys. Rev. D 101 (2020) 072001

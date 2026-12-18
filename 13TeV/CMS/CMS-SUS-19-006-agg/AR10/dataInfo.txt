@@ -1,9 +1,8 @@
 dataId: AR10
 dataType: efficiencyMap
 observedN: 98
-expectedBG: 93.1
-bgError: 11.94152
-comment: SR57_Njet45_Nb2_HT6001200_MHT600850
-upperLimit: 0.256639*fb
-expectedUpperLimit: 0.222780*fb
-aggregated: SR57
+expectedBG: 96.2
+bgError: 8.4
+upperLimit: 0.201886*fb
+expectedUpperLimit: 0.190439*fb
+aggregated: SR57_Njet45_Nb2_HT6001200_MHT600850

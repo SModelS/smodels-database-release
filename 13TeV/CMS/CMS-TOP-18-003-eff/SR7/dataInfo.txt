@@ -1,0 +1,8 @@
+dataId: SR7
+dataType: efficiencyMap
+observedN: 0
+expectedBG: 1.9
+bgError: 0.5
+comment: signal region SR7 of the recast in arXiv:2609.00127
+upperLimit: 0.0175341*fb
+expectedUpperLimit: 0.0276727*fb

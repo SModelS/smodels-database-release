@@ -1,0 +1,8 @@
+dataId: SR_4L_OSSF2__LTMET_200_400
+dataType: efficiencyMap
+observedN: 387
+expectedBG: 344.55
+bgError: 48.398
+comment: signal region 4L_OSSF2__LTMET_200_400 of the recast in arXiv:2609.00127
+upperLimit: 1.09022*fb
+expectedUpperLimit: 1.05056*fb

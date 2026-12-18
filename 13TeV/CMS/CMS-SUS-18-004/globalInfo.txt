@@ -1,6 +1,7 @@
 id: CMS-SUS-18-004
 sqrts: 13*TeV
 lumi: 137/fb
+prettyName: 2-3 soft l
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-18-004/index.html
 arxiv: https://arxiv.org/abs/2111.06296
 publication: JHEP 04 (2022) 091

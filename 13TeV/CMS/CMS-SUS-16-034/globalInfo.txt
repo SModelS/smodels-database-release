@@ -1,6 +1,7 @@
 id: CMS-SUS-16-034
 sqrts: 13*TeV
 lumi: 35.9/fb
+prettyName: 2 SFOS l
 url: http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-16-034/index.html
 arxiv: https://arxiv.org/abs/1709.08908
 publication: JHEP 03 (2018) 076

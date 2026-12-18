@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2018-12
 sqrts: 13.0*TeV
 lumi: 139./fb
+prettyName: 0 l + jets
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2018-12/
 arxiv: https://arxiv.org/abs/2004.14060
 publication: Eur. Phys. J. C 80 (2020) 737

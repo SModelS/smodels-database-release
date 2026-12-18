@@ -1,6 +1,7 @@
 id: ATLAS-SUSY-2018-42
 sqrts: 13*TeV
 lumi: 139.0/fb
+prettyName: charged LLPs, dE/dx
 url: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2018-42/
 arxiv: https://arxiv.org/abs/2205.06013
 publication: JHEP 06 (2023) 158
